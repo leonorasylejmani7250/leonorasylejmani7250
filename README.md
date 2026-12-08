@@ -1,56 +1,93 @@
 # Hi, I'm Leonora Sylejmani
 
-Computational Data Science student at Michigan State University interested in data visualization, cloud computing, machine learning, and reproducible data workflows.
+Computational Data Science student at Michigan State University, interested in data science, machine
+learning, cloud computing, and data visualization.
 
 ## About Me
 
-I’m currently pursuing my degree at Michigan State University and building projects that combine data analysis, visualization, SQL, cloud tools, and machine learning workflows.
+I am passionate about applying data science and technology to
+solve real-world problems. My experience includes statistical
+analysis, computer vision, cloud computing, database management,
+and reproducible data workflows.
 
-This semester I worked extensively with:
+My projects combine technical problem-solving with practical
+applications across multiple industries.
 
-- Python
-- SQL
-- AWS SageMaker
-- Docker
-- Git/GitHub
-- Data Visualization
-- Jupyter Notebooks
-
-You can view my full portfolio here:
-
-[Portfolio Website](file:///Users/leonorasylejmani/Desktop/CMSE492/professional_portfolio_template/docs/index.html)
+**[View My Professional Portfolio](https://leonorasylejmani7250.github.io/)**
 
 ---
 
 ## Featured Projects
 
-### AWS Cloud Computing Project
-Worked with AWS tools to analyze NYC 311 data and build cloud-based workflows.
+### MSU FRUIT — Computer Vision and Machine Learning
 
-https://github.com/leonorasylejmani7250/aws-nyc311-sylejman
+Collaborated with National Grape and MSU AgBioResearch to
+explore scalable fruit yield estimation using video-based
+computer vision.
 
-### SQL + Docker Project
-Built reproducible SQL workflows using Docker and Adminer.
+- YOLO object detection
+- SAM image segmentation
+- High-performance computing (HPCC)
+- Agricultural data analysis
+- Machine learning workflows
 
-https://github.com/leonorasylejmani7250/cmse492-hw02-sylejman
+[View Repository](https://github.com/leonorasylejmani7250/Capstone-MSU_Fruit)
 
-### Data Analysis Project
-Performed data cleaning, analysis, and visualization using Python.
+### AWS Cloud Computing — NYC 311 Data Analysis
 
-https://github.com/leonorasylejmani7250/cmse492-hw01-leonorasylejmani7250
+Utilized AWS SageMaker and Python to analyze NYC 311 data
+and develop cloud-based data analysis workflows.
+
+[View Repository](https://github.com/leonorasylejmani7250/aws-nyc311-sylejman)
+
+### SQL and Docker — Database Management
+
+Developed reproducible SQL workflows using Docker and Adminer
+for database management and data analysis.
+
+[View Repository](https://github.com/leonorasylejmani7250/cmse492-hw02-sylejman)
+
+### Sales Data Analysis and Reproducibility
+
+Developed a reproducible Python analysis pipeline to clean
+sales data, calculate summary statistics, and visualize
+revenue by region and product category.
+
+- pandas and Matplotlib
+- Statistical summaries
+- Python environment management
+- Docker containerization
+
+[View Repository](https://github.com/leonorasylejmani7250/cmse492-hw01-leonorasylejmani7250)
 
 ---
 
-## Skills
+## Technical Skills
 
-- Python  
-- SQL  
-- AWS  
-- Docker  
-- Git  
-- Data Visualization  
-- Machine Learning  
+| Category | Technologies |
+|----------|-------------|
+| Programming | Python, SQL, C++ |
+| Data Analysis | pandas, NumPy |
+| Visualization | Matplotlib |
+| Machine Learning | YOLO, SAM, Computer Vision |
+| Cloud Computing | AWS, AWS SageMaker |
+| Development Tools | Git, GitHub, Docker, VS Code |
+| Computing Environments | Jupyter Notebook, HPCC, venv, uv |
+| Database Management | SQL, Adminer |
 
-## Connect
+---
 
-Email: sylejman@msu.edu
+## Education
+
+**Michigan State University**
+
+- Major: Computational Data Science
+- Minor: Finance
+
+---
+
+## Connect With Me
+
+- [Professional Portfolio](https://leonorasylejmani7250.github.io/)
+- [GitHub](https://github.com/leonorasylejmani7250)
+- [Email](mailto:sylejman@msu.edu)
